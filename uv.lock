@@ -3636,11 +3636,11 @@ wheels = [
 
 [[package]]
 name = "types-pynput"
-version = "1.8.1.20261205"
+version = "1.8.1.20261226"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/53/70/56da08f1043a3ec2ea2f31109621aca3ca4afee36fad9f6032c0f723d4b0/types_pynput-1.8.1.20261205.tar.gz", hash = "sha256:3fbfc2b2905a4f422679e9014a5ddf9d35ea3fcfee7d012fd835c16f0c755f87", size = 12758, upload-time = "2026-12-05T09:54:54.359Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5d/ac/1ae7ea39844bfea3b8efcb0d2449e8af2f093b3e6d00f2d821aa3d43d2ea/types_pynput-1.8.1.20261226.tar.gz", hash = "sha256:1e65dcfd24e869156772349933febc944b5e7e7c7d3ca7d90b9b82499ef5311d", size = 12822, upload-time = "2026-12-26T07:55:35.991Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d7/d5/a3621f3afa921977d1f1b02ccc8ee3860554cb608b9680ad146ac0e65327/types_pynput-1.8.1.20261205-py3-none-any.whl", hash = "sha256:9d50ee348e31b1bb4920706288873c548da8e4d22ddf97a8c9231ef267d77b14", size = 12369, upload-time = "2026-12-05T09:54:53.534Z" },
+    { url = "https://files.pythonhosted.org/packages/d6/75/f44e38913318cf17882034ef73a2ab7f089a98170b834e76db605ba86ce9/types_pynput-1.8.1.20261226-py3-none-any.whl", hash = "sha256:d3bd0a532e18fd3888ad001bc7c1ac6fe91053cfd18ac99a2f3e85455930e05e", size = 12366, upload-time = "2026-12-26T07:55:35.212Z" },
 ]
 
 [[package]]
